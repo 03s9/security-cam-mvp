@@ -1,0 +1,10 @@
+# Só os valores que você quer mudar. Padrões em secam/config.py. Rode: python -m secam --config config.yaml
+# Calibre pelo ensaio: python -m secam.evaluate rehearsal/
+closing_floor: 1.5   # abaixo disso (larguras de ombro/s) o movimento não conta
+closing_hi: 6.0      # a partir disso o golpe vale 1.0
+near_sw: 1.5         # só conta se o pulso estiver a menos de 1.5 larguras de ombro da vítima
+window_s: 0.5       # janela de tempo
+alarm_mass: 1.5     # soma dos scores na janela p/ ALARME
+closed_ratio: 0.7    # EAR < 70% do seu EAR de olho aberto => fechado
+closed_secs: 2.0
+retention_days: 7

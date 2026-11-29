@@ -1,0 +1,7 @@
+- mediapipe 1.2.3: usar tasks API (vision.FaceLandmarker, modelo .task baixado); EAR em pixels, não normalizado.
+- ultralytics track() exige `lap` (já em pyproject); device 'mps' ok no M4 Max.
+- Blendshapes: sorriso gera browDown alto (0.83) -> raiva suprimida por mouthSmile.
+- Python do sistema é 3.15: usar uv com 3.12 (requires-python <3.13).
+- Alarme por MASSA de score numa janela (alarm_mass), não por N frames: soco real a 15 FPS dá ~0.5-0.8/frame em 2-3 frames; limiar por frame (0.7) e EMA nunca disparavam.
+- macOS BSD sed: `sed -i ''` obrigatório; preferir a ferramenta Edit.
+- arm_factor: 0.6 (braço dobrado) a 1.0 (reto) por razão ombro-pulso/comprimento do braço; neutro 0.8 se cotovelo some.

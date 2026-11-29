@@ -1,0 +1,19 @@
+[project]
+name = "secam"
+version = "0.1.0"
+description = "MVP local de segurança por webcam: ameaça (pose + faca) e sonolência (EAR)"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "opencv-python",
+  "mediapipe",
+  "ultralytics",
+  "lap",
+  "numpy",
+  "pyyaml",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
