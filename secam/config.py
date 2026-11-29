@@ -14,6 +14,7 @@ class Config:
     pre_s: float = 10.0
     post_s: float = 10.0
     cooldown_s: float = 30.0
+    alert_hold_s: float = 3.0  # alerta vermelho fica na tela por este tempo após o evento
     retention_days: int = 7
     sound: str = "/System/Library/Sounds/Sosumi.aiff"
     # sonolência

@@ -4,3 +4,4 @@ clips/
 rehearsal/
 models/
 *.pyc
+.DS_Store

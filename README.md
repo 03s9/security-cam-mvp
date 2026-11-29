@@ -14,8 +14,8 @@ macOS: Ajustes > Privacidade > Câmera, autorize o terminal que vai rodar.
 
 ## Uso
 ```bash
-.venv/bin/python -m secam                    # DRY-RUN (padrão): mostra score e grava clipe, sem sirene
-.venv/bin/python -m secam --live             # liga a sirene
+.venv/bin/python -m secam                    # padrão: som + alerta vermelho (3 s) + clipe
+.venv/bin/python -m secam --dry-run          # ensaio: igual, mas sem som
 .venv/bin/python -m secam --source video.mp4 --no-window
 ```
 Teclas: `p` pausa a detecção (palavra de segurança do ensaio), `q` sai. Os primeiros 5 s calibram o seu EAR: olhos abertos olhando para a câmera.

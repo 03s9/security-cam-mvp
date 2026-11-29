@@ -80,6 +80,20 @@ class Cooldown:
         return True
 
 
+class AlertLatch:
+    """Mantém o alerta visível por hold_s depois que a condição acaba (um soco dura décimos de segundo)."""
+
+    def __init__(self, hold_s: float) -> None:
+        self.hold_s = hold_s
+        self._kind: str | None = None
+        self._until = 0.0
+
+    def update(self, t: float, kind: str | None) -> str | None:
+        if kind:
+            self._kind, self._until = kind, t + self.hold_s
+        return self._kind if t < self._until else None
+
+
 def play_sound(path: str) -> None:
     subprocess.Popen(["afplay", path], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
