@@ -1,18 +1,18 @@
 # REPO_MAP.md — Mapa Neural de Símbolos e Conexões
 
-> Atualizado em: `2026-11-29 19:28:19` | Hash do código: `768f6cd0c9a4` (se `build_neural_map.py . --check` sair com 1, regenere este mapa)
+> Atualizado em: `2026-11-29 19:33:06` | Hash do código: `0b2eb2873536` (se `build_neural_map.py . --check` sair com 1, regenere este mapa)
 > **Instrução para IAs (Antigravity, Cursor, Claude Code)**: Use os intervalos `[L<inicio>-L<fim>]` abaixo para ler apenas as linhas necessárias (`StartLine`/`EndLine`). Nunca leia arquivos inteiros grandes sem consultar este mapa.
 
-**Resumo do Grafo**: `11` arquivos indexados | `67` símbolos mapeados.
+**Resumo do Grafo**: `12` arquivos indexados | `79` símbolos mapeados.
 
 ### `secam/__init__.py` (Python, 0 lines)
   - *(no top-level symbols extracted)*
 
-### `secam/__main__.py` (Python, 105 lines)
-  - `def draw()` [L18-L39]
-  - `def main()` [L42-L101]
+### `secam/__main__.py` (Python, 114 lines)
+  - `def draw()` [L19-L45]
+  - `def main()` [L48-L110]
 
-### `secam/actions.py` (Python, 92 lines)
+### `secam/actions.py` (Python, 106 lines)
   - `class ClipRecorder` [L16-L68]
     - `def ClipRecorder.__init__()` [L19-L24]
     - `def ClipRecorder.push()` [L26-L40]
@@ -22,12 +22,15 @@
   - `class Cooldown` [L71-L80]
     - `def Cooldown.__init__()` [L72-L74]
     - `def Cooldown.ready()` [L76-L80]
-  - `def play_sound()` [L83-L84]
-  - `def purge_old()` [L87-L92]
+  - `class AlertLatch` [L83-L94]
+    - `def AlertLatch.__init__()` [L86-L89]
+    - `def AlertLatch.update()` [L91-L94]
+  - `def play_sound()` [L97-L98]
+  - `def purge_old()` [L101-L106]
 
-### `secam/config.py` (Python, 46 lines)
-  - `class Config` [L10-L46]
-    - `def Config.load()` [L39-L46]
+### `secam/config.py` (Python, 47 lines)
+  - `class Config` [L10-L47]
+    - `def Config.load()` [L40-L47]
 
 ### `secam/detector.py` (Python, 124 lines)
   - `class Result` [L22-L30]
@@ -68,6 +71,17 @@
 
 ### `secam/ui.py` (Python, 31 lines)
   - `def draw_skeleton()` [L17-L31]
+
+### `tests/test_alert.py` (Python, 65 lines)
+  - `def test_alert_latch_holds_after_condition_ends()` [L13-L18]
+  - `def test_draw_alert_paints_red_border_and_tint()` [L21-L26]
+  - `def test_no_alert_leaves_frame_unpainted()` [L29-L32]
+  - `class AlarmingDetector` [L35-L40]
+    - `def AlarmingDetector.__init__()` [L36-L37]
+    - `def AlarmingDetector.process()` [L39-L40]
+  - `def run_main()` [L43-L57]
+  - `def test_sound_plays_by_default()` [L60-L61]
+  - `def test_dry_run_flag_silences_sound()` [L64-L65]
 
 ### `tests/test_detector.py` (Python, 60 lines)
   - `def make()` [L13-L21]

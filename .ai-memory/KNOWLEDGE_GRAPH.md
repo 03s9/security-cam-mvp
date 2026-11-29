@@ -5,3 +5,4 @@
 - Alarme por MASSA de score numa janela (alarm_mass), não por N frames: soco real a 15 FPS dá ~0.5-0.8/frame em 2-3 frames; limiar por frame (0.7) e EMA nunca disparavam.
 - macOS BSD sed: `sed -i ''` obrigatório; preferir a ferramenta Edit.
 - arm_factor: 0.6 (braço dobrado) a 1.0 (reto) por razão ombro-pulso/comprimento do braço; neutro 0.8 se cotovelo some.
+- Bug 'sem som/sem vermelho': dry-run era o padrão (som só com --live) e o vermelho durava só enquanto a condição durava (golpe ~0.5 s). Agora som padrão + AlertLatch(alert_hold_s=3).
